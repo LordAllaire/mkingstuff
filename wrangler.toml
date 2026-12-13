@@ -1,0 +1,13 @@
+name = "mkingstuff"
+main = "worker/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+# only these paths run code; everything else is served as plain files
+run_worker_first = ["/api/*", "/uploads/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mkingstuff-db"
+database_id = "PASTE_YOUR_DATABASE_ID_HERE"
