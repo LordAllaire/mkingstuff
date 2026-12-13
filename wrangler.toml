@@ -9,5 +9,5 @@ run_worker_first = ["/api/*", "/uploads/*"]
 
 [[d1_databases]]
 binding = "DB"
-database_name = "mkingstuff-db"
-database_id = "PASTE_YOUR_DATABASE_ID_HERE"
+database_name = "mkingstuff"
+database_id = "47f9f820-2eb9-4ae2-a251-a80717c5a422"
